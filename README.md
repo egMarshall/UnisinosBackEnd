@@ -27,7 +27,7 @@ Sistema back-end para gestão acadêmica com autenticação JWT e autorização 
 ### 1. Clone o repositório
 
 ```bash
-git clone [<https://github.com/egMarshall/unisinosDesafioBack.git>](https://github.com/egMarshall/UnisinosBackEnd.git)
+git clone https://github.com/egMarshall/unisinosDesafioBack.git
 cd gestao-academica-api
 ```
 
