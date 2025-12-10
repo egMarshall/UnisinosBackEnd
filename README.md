@@ -1,7 +1,7 @@
 
 ---
 
-# 📚 API Gestão Acadêmica (Back-End Unisinos)
+# 📚 API de Gestão Acadêmica (Back-End Unisinos)
 
 Sistema back-end para gestão acadêmica com autenticação JWT e autorização baseada em papéis (RBAC - Role-Based Access Control).
 
@@ -28,7 +28,7 @@ Sistema back-end para gestão acadêmica com autenticação JWT e autorização 
 
 ```bash
 git clone https://github.com/egMarshall/unisinosDesafioBack.git
-cd gestao-academica-api
+cd UnisinosBackEnd
 ```
 
 ### 2. Instale as dependências
